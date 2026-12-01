@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coordinador(a) Rentas Cortas – Cali</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: cálido, profesional, hospitalario; habla directo al candidato
+   IDEA: la "consola de huéspedes" de una operación de rentas cortas — mensajes que llegan y casos que se escalan
+   PICTURE: embudo de mensajes: 10.500 entran, agentes resuelven 8.500, este rol toma 2.000 y coordina equipos en cada país
+   COLOUR and TYPE: laguna profunda #0e3a46 dominante, arena #f3e6cf soporte, coral #ff6a55 acento; Sora + Inter
+   LAYOUT: banda oscura con título y embudo, luego cifras, responsabilidades en dos columnas, requisitos, cierre con postulación */
+:root{color-scheme:light dark;
+--bg:light-dark(#fbf8f2,#0a1d23);--ink:light-dark(#14272d,#eef3f2);--mut:light-dark(#4d6067,#a9bcbf);
+--deep:#0e3a46;--deep2:#0b2e38;--sand:#f3e6cf;--coral:#ff6a55;--teal:#3fb5a8;
+--card:light-dark(#ffffff,#10292f);--line:light-dark(#e6dfd2,#1f3d44)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Sora,Inter,sans-serif;margin:0;text-wrap:balance}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.hero{background:linear-gradient(160deg,var(--deep) 0%,var(--deep2) 100%);color:#f4f1ea}
+.brand{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-size:14px;color:#cfe2e0;margin-bottom:clamp(24px,4vw,44px)}
+.brand b{font-family:Sora;font-size:18px;color:#fff;letter-spacing:.02em}
+.pill{border:1px solid #2f6470;border-radius:999px;padding:5px 12px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center}
+h1{font-size:clamp(32px,4.6vw,50px);line-height:1.06;font-weight:700}
+.sub{font-size:18px;color:#d5e5e3;margin:18px 0 22px;max-width:34em}
+.cond{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:#2f6470;border:1px solid #2f6470;border-radius:12px;overflow:hidden;margin-bottom:16px}
+.cond div{background:#0d3540;padding:10px 14px}
+.cond small{display:block;font-size:13px;color:#a9cfcb}
+.cond b{font-family:Sora;font-size:17px;color:#fff;font-weight:600}
+.cond div:nth-child(3) b{color:var(--coral)}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags span{background:#ffffff14;border-radius:8px;padding:6px 12px;font-size:14px}
+.tags span.hot{background:var(--coral);color:#2a0d08;font-weight:600}
+.fig{position:relative;min-height:360px}
+.fig svg{width:100%;height:auto;display:block}
+.fig text{font-family:Inter,sans-serif}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.stat{background:var(--card);padding:20px}
+.stat .n{font-family:Sora;font-size:clamp(26px,3.4vw,36px);font-weight:700;line-height:1.1;white-space:nowrap}
+.stat .l{color:var(--mut);font-size:14.5px;margin-top:4px}
+.stat .n.c{color:var(--coral)}
+h2{font-size:clamp(24px,3vw,32px);line-height:1.15;margin-bottom:8px}
+.lead{color:var(--mut);max-width:44em;margin:0 0 26px}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 24px}
+.box h3{font-size:18px;margin-bottom:10px;display:flex;align-items:center;gap:10px}
+.box h3 i{width:30px;height:30px;border-radius:9px;background:var(--deep);flex:none;display:grid;place-items:center}
+.box h3 i svg{width:17px;height:17px}
+ul{margin:0;padding-left:20px}li{margin:6px 0}li::marker{color:var(--teal)}
+.req{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:18px}
+.must li::marker{color:var(--coral)}
+.apply{background:var(--sand);color:#1d2a2d}
+.apply .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;align-items:center}
+.apply h2{color:#0e3a46}
+.mail{background:#0e3a46;color:#fff;border-radius:14px;padding:22px 24px}
+.mail .a{font-family:Sora;font-size:clamp(19px,2.4vw,24px);font-weight:600;overflow-wrap:anywhere}
+.btn{display:inline-flex;align-items:center;min-height:44px;margin-top:14px;padding:0 18px;border-radius:10px;background:var(--coral);color:#2a0d08;font-weight:600;border:0;font:600 16px Inter,sans-serif;cursor:pointer}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.foot{font-size:13.5px;color:var(--mut);text-align:center;padding:22px 16px}
+@media(max-width:860px){.grid,.apply .wrap,.req{grid-template-columns:minmax(0,1fr)}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.cols{grid-template-columns:minmax(0,1fr)}.fig{min-height:0}}
+@media(prefers-reduced-motion:no-preference){.flow{stroke-dasharray:6 8;animation:f 1.6s linear infinite}@keyframes f{to{stroke-dashoffset:-28}}}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+ <div class="wrap">
+  <div class="brand"><b>YUMPER</b><span class="pill">Búsqueda activa · Cliente confidencial</span></div>
+  <div class="grid">
+   <div>
+    <h1>Coordinador(a) de Operaciones y Experiencia del Cliente</h1>
+    <p class="sub">Rentas cortas y hotelería en varios países. Buscamos un perfil junior con energía, que resuelva lo que los agentes no pueden: coordinas a los equipos en terreno, cierras cada caso y mantienes informados a los propietarios.</p>
+    <div class="cond">
+     <div><small>Ubicación</small><b>Cali, Colombia</b></div>
+     <div><small>Modalidad</small><b>Híbrido</b></div>
+     <div><small>Salario</small><b>$2.500.000</b></div>
+     <div><small>Futuro</small><b>Posibilidad de crecimiento</b></div>
+    </div>
+    <div class="tags"><span>Real estate · Rentas cortas</span><span>Operación multi-país</span><span class="hot">Inglés requerido</span></div>
+   </div>
+   <div class="fig" aria-label="Flujo de mensajes: 10.500 al mes, 8.500 resueltos por agentes, 2.000 para este cargo, coordinados con equipos de limpieza, técnicos y servicio en cada país">
+    <svg viewBox="0 0 520 380" role="img">
+     <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#3fb5a8"/><stop offset="1" stop-color="#ff6a55"/></linearGradient></defs>
+     <rect x="10" y="20" width="150" height="340" rx="16" fill="#ffffff10" stroke="#2f6470"/>
+     <text x="85" y="62" text-anchor="middle" fill="#cfe2e0" font-size="13">Mensajes al mes</text>
+     <text x="85" y="98" text-anchor="middle" fill="#fff" font-size="30" font-weight="700">10.500</text>
+     <rect x="30" y="122" width="110" height="168" rx="10" fill="#3fb5a833"/>
+     <text x="85" y="198" text-anchor="middle" fill="#fff" font-size="20" font-weight="700">8.500</text>
+     <text x="85" y="218" text-anchor="middle" fill="#cfe2e0" font-size="12">agentes</text>
+     <rect x="30" y="298" width="110" height="44" rx="10" fill="#ff6a55"/>
+     <text x="85" y="326" text-anchor="middle" fill="#2a0d08" font-size="16" font-weight="700">2.000</text>
+     <path class="flow" d="M140 320 C200 320 200 190 252 190" fill="none" stroke="url(#g)" stroke-width="3"/>
+     <circle cx="300" cy="190" r="48" fill="#ff6a55"/>
+     <circle cx="300" cy="190" r="58" fill="none" stroke="#ff6a5555" stroke-width="2"/>
+     <text x="300" y="186" text-anchor="middle" fill="#2a0d08" font-size="13" font-weight="700">Tú</text>
+     <text x="300" y="204" text-anchor="middle" fill="#2a0d08" font-size="12">~35 casos/día</text>
+     <g fill="none" stroke="#3fb5a8" stroke-width="2"><path class="flow" d="M348 180 L400 70"/><path class="flow" d="M352 190 L400 150"/><path class="flow" d="M352 200 L400 230"/><path class="flow" d="M348 210 L400 310"/></g>
+     <g font-size="13" fill="#fff">
+      <rect x="400" y="48" width="112" height="40" rx="10" fill="#ffffff14" stroke="#2f6470"/><text x="456" y="73" text-anchor="middle">Limpieza</text>
+      <rect x="400" y="130" width="112" height="40" rx="10" fill="#ffffff14" stroke="#2f6470"/><text x="456" y="155" text-anchor="middle">Técnicos</text>
+      <rect x="400" y="210" width="112" height="40" rx="10" fill="#ffffff14" stroke="#2f6470"/><text x="456" y="235" text-anchor="middle">Servicio</text>
+      <rect x="400" y="290" width="112" height="40" rx="10" fill="#f3e6cf"/><text x="456" y="315" text-anchor="middle" fill="#0e3a46" font-weight="600">Propietarios</text>
+     </g>
+     <text x="456" y="30" text-anchor="middle" fill="#cfe2e0" font-size="12">Equipos en cada país</text>
+    </svg>
+   </div>
+  </div>
+ </div>
+</header>
+
+<section class="band">
+ <div class="wrap">
+  <h2>La operación en cifras</h2>
+  <p class="lead">Un volumen alto y real. La mayoría de los mensajes los resuelven los agentes; a ti llegan los casos que necesitan gestión, seguimiento y una solución en el lugar.</p>
+  <div class="stats">
+   <div class="stat"><div class="n">10.500</div><div class="l">mensajes al mes en total</div></div>
+   <div class="stat"><div class="n">8.500</div><div class="l">resueltos por el equipo de agentes</div></div>
+   <div class="stat"><div class="n c">~2.000</div><div class="l">mensajes al mes de servicio al cliente a tu cargo</div></div>
+   <div class="stat"><div class="n c">~35</div><div class="l">casos diarios de gestión y seguimiento</div></div>
+  </div>
+  <p class="lead" style="margin-top:16px">Cerca del <strong>50% del volumen es hotelería</strong>; el resto, rentas cortas en distintas ciudades y países.</p>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap">
+  <h2>Qué harás</h2>
+  <p class="lead">Tu trabajo es que cada huésped tenga una solución y que cada propietario sepa cómo va su inmueble.</p>
+  <div class="cols">
+   <div class="box"><h3><i><svg viewBox="0 0 24 24" fill="none" stroke="#f3e6cf" stroke-width="2"><path d="M4 5h16v11H8l-4 4z"/></svg></i>Atención y solución de casos</h3>
+    <ul><li>Responder y gestionar los mensajes de servicio al cliente escalados por los agentes.</li>
+    <li>Dar solución a incidencias de huéspedes: limpieza, daños, fallas técnicas, acceso, check-in y check-out.</li>
+    <li>Priorizar los casos por urgencia y cerrar cada uno con el huésped.</li></ul></div>
+   <div class="box"><h3><i><svg viewBox="0 0 24 24" fill="none" stroke="#f3e6cf" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></i>Coordinación con equipos en cada país</h3>
+    <ul><li>Hacer seguimiento constante a las personas en terreno: personal de limpieza, técnicos y servicio.</li>
+    <li>Asignar cada caso a quien puede resolverlo y confirmar que quede resuelto.</li>
+    <li>Cuando no hay quien lo resuelva, buscar y gestionar la ayuda (proveedores, técnicos externos).</li></ul></div>
+   <div class="box"><h3><i><svg viewBox="0 0 24 24" fill="none" stroke="#f3e6cf" stroke-width="2"><path d="M3 11l9-7 9 7v9H3z"/><path d="M9 20v-6h6v6"/></svg></i>Relación con propietarios</h3>
+    <ul><li>Comunicarse con los propietarios de forma clara y profesional, en español e inglés.</li>
+    <li>Informar sobre incidencias, reparaciones y decisiones que afectan su inmueble.</li>
+    <li>Atender sus preguntas y mantener una relación de confianza.</li></ul></div>
+   <div class="box"><h3><i><svg viewBox="0 0 24 24" fill="none" stroke="#f3e6cf" stroke-width="2"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></i>Reportes de operación</h3>
+    <ul><li>Preparar reportes periódicos para los propietarios sobre el estado de sus propiedades.</li>
+    <li>Reportar indicadores de la operación hotelera: ocupación, incidencias, tiempos de respuesta y satisfacción.</li>
+    <li>Detectar problemas que se repiten y proponer mejoras.</li></ul></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap">
+  <h2>Perfil que buscamos</h2>
+  <p class="lead">Si estás empezando tu carrera, no te quedas en el problema sino que buscas la solución, y te motiva ver resultados, aquí vas a aprender y crecer.</p>
+  <div class="req">
+   <div class="box must"><h3>Requisitos</h3>
+    <ul><li><strong>Inglés conversacional o avanzado</strong>: escrito y hablado, para huéspedes y propietarios.</li>
+    <li>Recién graduado(a) o estudiante de últimos semestres en hotelería, turismo, administración, negocios o carreras afines.</li>
+    <li>Experiencia en servicio al cliente, hotelería o turismo (prácticas, primer empleo o trabajos de temporada cuentan).</li>
+    <li>Capacidad para manejar alto volumen de mensajes y hacer seguimiento hasta cerrar cada caso.</li>
+    <li>Manejo de herramientas digitales: mensajería, hojas de cálculo y reportes.</li>
+    <li>Vivir en Cali (modalidad híbrida).</li></ul>
+    <p style="margin:14px 0 0;color:var(--mut)"><strong style="color:var(--ink)">Suma puntos si…</strong> conoces Airbnb, Booking o VRBO, o has coordinado equipos o proyectos (en la universidad, voluntariados o trabajos anteriores).</p></div>
+   <div class="box"><h3>Competencias clave</h3>
+    <ul><li>Actitud resolutiva bajo presión</li><li>Orientación al cliente y a la experiencia del huésped</li>
+    <li>Orientación al logro y a resultados</li><li>Comunicación clara con huéspedes, equipos y propietarios</li>
+    <li>Organización y priorización</li><li>Seguimiento y cierre de casos</li></ul></div>
+  </div>
+ </div>
+</section>
+
+<section class="band apply">
+ <div class="wrap">
+  <div><h2>¿Te interesa?</h2>
+   <p>Envía tu hoja de vida (en español o inglés) con el asunto <strong>“Coordinador(a) Rentas Cortas – Cali”</strong>. Si tu perfil encaja, te contactaremos para agendar una entrevista virtual.</p>
+   <p><strong>Cali · Híbrido · $2.500.000 · Posibilidad de crecimiento</strong></p></div>
+  <div class="mail"><div style="font-size:14px;color:#cfe2e0">Postúlate a</div>
+   <div class="a" id="em">smolano@yumper.us</div>
+   <button class="btn" id="cp" type="button">Copiar correo</button></div>
+ </div>
+</section>
+
+<p class="foot">Proceso de selección a cargo de Yumper · Stephanie Molano, Talent Acquisition Director · yumper.us</p>
+
+<script>{
+const b=document.getElementById('cp');
+b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('smolano@yumper.us');b.textContent='¡Copiado!'}catch(e){b.textContent='smolano@yumper.us'}setTimeout(()=>b.textContent='Copiar correo',2200)});
+}</script>
+</body>
+</html>
