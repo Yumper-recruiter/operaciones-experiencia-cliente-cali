@@ -47,6 +47,12 @@ h1{font-size:clamp(32px,4.6vw,50px);line-height:1.06;font-weight:700}
 .stat .n.c{color:var(--coral)}
 h2{font-size:clamp(24px,3vw,32px);line-height:1.15;margin-bottom:8px}
 .lead{color:var(--mut);max-width:44em;margin:0 0 26px}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:0 0 18px}
+.three div{background:var(--deep);color:#f4f1ea;border-radius:14px;padding:20px 22px}
+.three b{display:block;font-family:Sora;font-size:19px;color:#fff;margin:8px 0 4px}
+.three span{font-size:13px;font-weight:600;color:#2a0d08;background:var(--coral);border-radius:999px;padding:3px 10px}
+.three p{margin:0;color:#cfe2e0;font-size:15px}
+@media(max-width:760px){.three{grid-template-columns:minmax(0,1fr)}}
 .cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
 .box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 24px}
 .box h3{font-size:18px;margin-bottom:10px;display:flex;align-items:center;gap:10px}
@@ -80,7 +86,7 @@ ul{margin:0;padding-left:20px}li{margin:6px 0}li::marker{color:var(--teal)}
     <div class="cond">
      <div><small>Ubicación</small><b>Cali, Colombia</b></div>
      <div><small>Modalidad</small><b>Híbrido</b></div>
-     <div><small>Salario</small><b>$2.500.000</b></div>
+     <div><small>Salario</small><b>$3.000.000</b></div>
      <div><small>Futuro</small><b>Posibilidad de crecimiento</b></div>
     </div>
     <div class="tags"><span>Startup · Real estate global</span><span>Crecimiento exponencial</span><span>Mindset tech</span><span class="hot">Inglés requerido</span></div>
@@ -159,14 +165,16 @@ ul{margin:0;padding-left:20px}li{margin:6px 0}li::marker{color:var(--teal)}
  <div class="wrap">
   <h2>Perfil que buscamos</h2>
   <p class="lead">Buscamos recién graduados con mindset tech que quieran ser parte de una operación que mueve miles de mensajes, que disfruten gestionar y resolver todos los días, y que se sientan cómodos hablando con la alta dirección. La tecnología ya hace mucho, pero esta operación necesita personas que piensen, decidan y den la cara.</p>
+  <div class="three">
+   <div><span>Sí o sí</span><b>Graduado(a)</b><p>Profesional en administración, ingeniería industrial, negocios o carreras afines.</p></div>
+   <div><span>Sí o sí</span><b>Inglés</b><p>Conversacional o avanzado: trabajarás con equipos y clientes en distintos países.</p></div>
+   <div><span>Sí o sí</span><b>Mindset tech</b><p>Te mueves fácil entre herramientas digitales y siempre buscas hacer las cosas mejor y más rápido.</p></div>
+  </div>
   <div class="req">
-   <div class="box must"><h3>Requisitos</h3>
-    <ul><li><strong>Inglés conversacional o avanzado</strong>: escrito y hablado, para huéspedes y propietarios.</li>
-    <li>Graduado(a) o recién graduado(a) en administración, ingeniería industrial, negocios o carreras afines.</li>
-    <li>Capacidad comprobada para solucionar problemas y gestionar varios casos a la vez hasta cerrarlos.</li>
+   <div class="box must"><h3>También buscamos</h3>
+    <ul><li>Capacidad comprobada para solucionar problemas y gestionar varios casos a la vez hasta cerrarlos.</li>
     <li>Seguridad para comunicarse con gerentes y C-levels: presentar resultados, escalar problemas y proponer soluciones.</li>
     <li>Experiencia en servicio o atención al cliente (prácticas o primer empleo cuentan).</li>
-    <li>Mindset tech: te mueves fácil entre herramientas digitales, hojas de cálculo y reportes, y siempre buscas cómo hacer las cosas mejor y más rápido.</li>
     <li>Vivir en Cali (modalidad híbrida).</li></ul>
     <p style="margin:14px 0 0;color:var(--mut)"><strong style="color:var(--ink)">Suma puntos si…</strong> has usado IA o automatizaciones, has coordinado equipos o proyectos (en la universidad, voluntariados o trabajos anteriores), o conoces plataformas como Airbnb o Booking.</p></div>
    <div class="box"><h3>Competencias clave</h3>
@@ -181,7 +189,7 @@ ul{margin:0;padding-left:20px}li{margin:6px 0}li::marker{color:var(--teal)}
  <div class="wrap">
   <div><h2>¿Te interesa?</h2>
    <p>Envía tu hoja de vida (en español o inglés) con el asunto <strong>“Coordinador(a) de Operaciones – Cali”</strong>. Si tu perfil encaja, te contactaremos para agendar una entrevista virtual.</p>
-   <p><strong>Cali · Híbrido · $2.500.000 · Posibilidad de crecimiento</strong></p></div>
+   <p><strong>Cali · Híbrido · $3.000.000 · Posibilidad de crecimiento</strong></p></div>
   <div class="mail"><div style="font-size:14px;color:#cfe2e0">Postúlate a</div>
    <div class="a" id="em">smolano@yumper.us</div>
    <button class="btn" id="cp" type="button">Copiar correo</button></div>
